@@ -1,9 +1,9 @@
 class EloConsole < Formula
   desc "ELO console -- local web console for the ELO Operator"
   homepage "https://github.com/ceaser/homebrew-ceaser"
-  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-console-v1.1.6/elo-console-1.1.6-arm64.tar.gz"
-  version "1.1.6"
-  sha256 "e23f0264541ec21f68f38f8a29bb7fcd1e9f8d011bacd3c7604361f0060fd7d6"
+  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-console-v2.0.0/elo-console-2.0.0-arm64.tar.gz"
+  version "2.0.0"
+  sha256 "c80cb8fccee2a22b6a3b79a7f4ad53d4d3988196c69cb48830ad330a80af693d"
 
   depends_on arch: :arm64
   depends_on :macos
