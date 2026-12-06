@@ -1,9 +1,9 @@
 class EloAgent < Formula
   desc "ELO agent -- Claude coding assistant for Telegram"
   homepage "https://github.com/ceaser/homebrew-ceaser"
-  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-agent-v2.1.0/elo-agent-2.1.0-arm64.tar.gz"
-  version "2.1.0"
-  sha256 "e0752baf44bbbe903ca68da045d545bc7c0259dea53e754b52302cd72edb1dfc"
+  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-agent-v2.2.0/elo-agent-2.2.0-arm64.tar.gz"
+  version "2.2.0"
+  sha256 "3a94f05b3581fc660e539b00e0ee217bc1182021465e1dabbdb55aca6a690f92"
 
   depends_on arch: :arm64
   depends_on :macos
