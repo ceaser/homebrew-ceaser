@@ -1,9 +1,9 @@
 class EloBot < Formula
   desc "ELO bot -- Telegram front-end for ELO agents"
   homepage "https://github.com/ceaser/homebrew-ceaser"
-  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-bot-v2.5.7/elo-bot-2.5.7-arm64.tar.gz"
-  version "2.5.7"
-  sha256 "304b6fa71e3a5b948e635dbe710787f4fcccc1c47cf74333552fdef97bb6c63a"
+  url "https://github.com/ceaser/homebrew-ceaser/releases/download/elo-bot-v2.5.8/elo-bot-2.5.8-arm64.tar.gz"
+  version "2.5.8"
+  sha256 "b86ae417401bed0b51d9a582987fbbd9fc00595c5cd97ff1408498fc970db8bb"
 
   depends_on arch: :arm64
   depends_on :macos
